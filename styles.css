@@ -1,0 +1,10 @@
+/* This is a comment in CSS */
+
+body {
+    background-color: lightseagreen;
+}
+h1 {
+   color: purple;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}

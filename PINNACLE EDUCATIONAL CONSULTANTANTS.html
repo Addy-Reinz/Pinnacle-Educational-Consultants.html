@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>PINNACLE EDUCATIONAL CONSULTANTS</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="coaching consultants pinnacle mbarara">
+        <meta name="keywords" content="pinnacle, coaching, best">
+        <meta name="author" content="ADRIAN ASASIRA">
+        <link rel="stylesheet" href="D:\Addy images\styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <script src="script.js"></script>
+    </head>
+    <style>
+        body {
+            margin: 0;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .topnav {
+            overflow: visible;
+            background-color: black;
+            position: sticky;
+            top: 0;
+            display: flex;
+            z-index: 100; /* Ensure the navbar is above other content */
+        }
+        .topnav a {
+            float: left;
+            color: white;
+            text-align: left;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 16px;
+            background-color: black;
+        }
+        .topnav a:active {
+            background-color: rgb(14, 231, 14);
+            color: black;  
+        }
+        .topnav a:hover {
+            background-color: rgb(16, 226, 16);
+            font-size: 17px;
+            color: black;
+        }
+        .dropdown {
+            float: left;
+            position: relative;
+        }
+        .dropdown .dropbtn {
+            font-size: 16px;
+            outline: none;
+            color: white;
+            border: none;
+            padding: 14px 16px;
+            background-color: black;
+            font-family: inherit;
+            margin: 0;
+        }
+        .topnav a:hover, .dropdown:hover .dropbtn {
+            background-color: green;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: black;
+            min-width: 160px;
+            box-shadow: 0 8px 16px 0 black;
+            z-index: 101; /* Ensure dropdown is above other elements */
+        }
+        .dropdown-content.show {
+            display: block;
+        }
+        .dropdown-content a {
+            float: none;
+            color: white;
+            text-decoration: none;
+            padding: 12px 16px;
+            display: block;
+            text-align: left;
+        }
+        .dropdown-content a:hover{
+            background-color: green;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        * {box-sizing: border-box;}
+        body {font-family: Verdana, Geneva, Tahoma, sans-serif;}
+        .mySlides {display: none;}
+        img {vertical-align: middle;}
+        .slideshow-container {
+            max-width: 100%;
+            position: relative;
+            margin: auto;
+        }
+        .text {
+            color: red;
+            font-size: 60px;
+            padding: 8px 12px;
+            position: absolute;
+            bottom: 8px;
+            width: 100%;
+            text-align: center;
+        }
+        .numbertext {
+            color: red;
+            font-size: 30px;
+            padding: 8px 12px;
+            position: absolute;
+            top: 0;
+        }
+        .dot {
+            height: 15px;
+            width: 15px;
+            margin: 0 12px;
+            background-color: white;
+            border-radius: 25%;
+            display: inline-block;
+            transition: background-color 0.6s;
+        }
+        .active {
+            background-color: black;
+        }
+        .fade {
+            animation-name: fade;
+            animation-duration: 1s;
+        }
+        @keyframes fade {
+            from {opacity: .4;}
+            to{opacity: 1;}
+        }
+        @media screen {
+            .text {font-size: 11px;}
+        }
+        .grid-container {
+            grid-template-columns: 0.5fr 2fr;
+            display: grid;
+            gap: 0;
+            margin: 0%;
+            padding-right: 0px;
+        }
+        h1 {
+            font-size: 50px;
+            text-align: center;
+            color: purple;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        h2 {
+            font-size: 40px;
+            text-align: center;
+            color: purple;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        p {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 15px;
+        }
+        sup {
+            vertical-align: super;
+            font-size: smaller;
+        }
+    </style>
+    <body>
+        <div class="grid-container">
+            <div><img src="D:\Addy images\logo.jpg" alt="logo" width="300px" height="300px"></div>
+            <div style="background-color: lightblue;">
+                <h1>PINNACLE EDUCATIONAL CONSULTANTS</h1>
+                <h2>BETTER THAN THE BEST</h2>
+            </div>
+        </div>
+        <div class="topnav">
+            <a href="home" class="active">Home</a>
+            <a href="About us.html" target="_blank">About us</a>
+            <a href="Rules.html" target="_blank">Rules and regulations</a>
+            <a href="https://www.google.com/maps/place/Uganda+Martyrs+Primary+School,+Mbarara/@-0.6076236,30.6589156,129m/data=!3m1!1e3!4m14!1m7!3m6!1s0x19d91baf5b61b45b:0x52500a361f6c8f6a!2sUganda+Martyrs+Primary+School,+Mbarara!8m2!3d-0.6075904!4d30.6591808!16s%2Fg%2F11dxdg8krz!3m5!1s0x19d91baf5b61b45b:0x52500a361f6c8f6a!8m2!3d-0.6075904!4d30.6591808!16s%2Fg%2F11dxdg8krz?entry=ttu&g_ep=EgoyMDI1MTIwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank">location</a>
+            <div class="dropdown">
+                <button onclick="myfunction()" class="dropbtn">Timetables
+                    <i class="fa fa-caret-down"></i>
+                </button>
+                <div id="dropdown-content" class="dropdown-content">
+                    <a href="S.1.html" target="_blank">S.1 timetable</a>
+                    <a href="S.2.html" target="_blank">S.2 timetable</a>
+                    <a href="S.3.html" target="_blank">S.3 timetable</a>
+                    <a href="S.4.html" target="_blank">S.4 timetable</a>
+                    <a href="S.5.html" target="_blank">S.5 timetable</a>
+                    <a href="S.6.html" target="_blank">S.6 timetable</a>
+                </div>
+            </div>
+        </div>
+        <div style="margin-bottom: 20px;">
+            <img src="D:\Addy images\first image.jpg" alt="first image" width="100%" height="800px">
+        </div>
+        <br>
+        <div class="slideshow-container">
+            <div class="mySlides fade">
+                <div class="numbertext">1/8</div>
+                <img src="D:\Addy images\first of show.jpg" alt="first of show" width="100%" height="700px">
+                <div class="text">Subjects taught</div>
+            </div>
+            <div class="mySlides fade">
+                <div class="numbertext">2/8</div>
+                <img src="D:\Addy images\practical session.jpg" alt="pratical session" width="100%" height="700px">
+                <div class="text">practical session</div>
+            </div>
+            <div class="mySlides fade">
+                <div class="numbertext">3/8</div>
+                <img src="D:\Addy images\rats for biology practical.jpg" alt="rats for biology practical" width="100%" height="700px">
+                <div class="text">rats for biology practicals</div> 
+            </div>
+             <div class="mySlides fade">
+                <div class="numbertext">4/8</div>
+                <img src="D:\Addy images\modern laboratory.jpg" alt="modern laboratory" width="100%" height="700px">
+                <div class="text">modern laboratory</div>
+            </div>
+             <div class="mySlides fade">
+                <div class="numbertext">5/8</div>
+                <img src="D:\Addy images\computer session.jpg" alt="computer session" width="100%" height="700px">
+                <div class="text">ICT session ongoing</div>
+            </div>
+             <div class="mySlides fade">
+                <div class="numbertext">6/8</div>
+                <img src="D:\Addy images\library.jpg" alt="library" width="100%" height="700px">
+                <div class="text">well stocked library</div>
+            </div>
+             <div class="mySlides fade">
+                <div class="numbertext">7/8</div>
+                <img src="D:\Addy images\space for staff.jpg" alt="space for staff" width="100%" height="700px">
+                <div class="text">Qualified staff teacher from across the country</div>
+            </div>
+             <div class="mySlides fade">
+                <div class="numbertext">8/8</div>
+                <img src="D:\Addy images\Ultramodern laboratory.jpg" alt="Ultramodern laboratory" width="100%" height="700px">
+                <div class="text">Ultramodern laboratory</div>
+            </div>
+        </div>
+        <br>
+        <div style="text-align: center;">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        <script>
+        let slideIndex = 0;
+        showSlides();
+        function showSlides() {
+            let i;
+            let slides = 
+            document.getElementsByClassName("mySlides");
+            let dots = 
+            document.getElementsByClassName("dot");
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}
+            for (i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace("active", "");
+            }
+            slides[slideIndex-1].style.display = "block";
+            dots[slideIndex-1].className += " active";
+            setTimeout(showSlides, 5000);
+        }
+        function myfunction() {
+            let dropdown = document.getElementById("dropdown-content");
+            dropdown.classList.toggle("show");
+        }
+        </script>
+        <div style="background-color: blue;">
+            <p style="text-align: center; color: black;">pinnacleeducationalconsultants@gmail.com</p>
+            <p style="text-align: center; color: black;">0781234867/0755997895</p>
+            <footer class="site-footer">
+                &copy; <span id="2025"></span> PINNACLE EDUCATIONAL CONSULTANTS. All rights reserved.
+            </footer>
+        </div>  
+    </body>
+</html>
